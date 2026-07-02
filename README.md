@@ -140,7 +140,7 @@ Otherwise    → HOLD  🟡
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/anvesh9621/QuantEdge.git
+git clone https://github.com/suprit2005/QuantEdge.git
 cd QuantEdge
 ```
 
@@ -269,8 +269,4 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 <div align="center">
 
-Built with ❤️ for the Indian stock market
 
-**[GitHub](https://github.com/anvesh9621/QuantEdge)** · **[Report Bug](https://github.com/anvesh9621/QuantEdge/issues)** · **[Request Feature](https://github.com/anvesh9621/QuantEdge/issues)**
-
-</div>
